@@ -64,5 +64,114 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-SystemLineage is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://systemlineage.com
+SystemLineage provides a static, public compliance deadline dataset covering regulatory requirements across multiple industries. The dataset is offered in JSON, CSV, and iCal formats under a CC BY 4.0 license, and is read‑only with no transactional capabilities. It includes tools such as whistleblowing, heat‑network compliance, battery passport, packaging EPR, OSHA record‑keeping, and more, all accessible via a free‑trial interface. The service is intended for compliance professionals and does not constitute legal advice.
+
+**Areas:** Company · Compliance · Dataset · Regulatory · OpenData
+
+## SystemLineage on APIs.io
+
+Everything profiled for SystemLineage is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/systemlineage-com/](https://apis.io/providers/systemlineage-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [SystemLineage Deadlines API](https://apis.io/apis/systemlineage-com/systemlineage-com-deadlines-api/) — The Deadlines API from SystemLineage, for deadlines.
+- [SystemLineage MCP API](https://apis.io/apis/systemlineage-com/systemlineage-com-mcp-api/) — The Mcp API from SystemLineage, for mcp.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [SystemLineage Agentic Access](https://apis.io/agentic-access/systemlineage-com/systemlineage-com-agentic-access/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [SystemLineage API Rules](https://apis.io/rules/systemlineage-com/systemlineage-com-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [SystemLineage Domain Security](https://apis.io/security/systemlineage-com/systemlineage-com-domain-security/)
+- [SystemLineage Trust Center](https://apis.io/security/systemlineage-com/systemlineage-com-trust-center/)
+- [SystemLineage Vulnerability Disclosure](https://apis.io/security/systemlineage-com/systemlineage-com-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [SystemLineage Plans Pricing](https://apis.io/plans/systemlineage-com/systemlineage-com-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://systemlineage.com)
+- [Documentation](https://systemlineage.com/deadlines/)
+- [API reference](https://systemlineage.com/openapi.json)
+- [Changelog](https://systemlineage.com/changelog/)
+- [Security](https://systemlineage.com/security/)
+- [Terms of service](https://systemlineage.com/terms/)
+- [Privacy policy](https://systemlineage.com/privacy-policy/)
+- [Status](https://systemlineage.com/status/)
+
+## API Evangelist rating
+
+**Kin Score 48.9** — developing · rubric 0.27.0 · scored 2026-12-23
+
+| Facet | Score |
+|---|---|
+| Discoverability | 65.0 |
+| Contract quality | 39.8 |
+| Contract governance | 65.5 |
+| Operational transparency | 42.1 |
+| Developer ergonomics | 23.1 |
+| Access clarity | 57.4 |
+
+**Agent readiness 45.2** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | unknown |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 35.3** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/systemlineage-com/](https://apis.io/providers/systemlineage-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for SystemLineage: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/systemlineage-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
