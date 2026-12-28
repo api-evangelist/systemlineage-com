@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-SystemLineage provides a static, public compliance deadline dataset covering regulatory requirements across multiple industries. The dataset is offered in JSON, CSV, and iCal formats under a CC BY 4.0 license, and is read‑only with no transactional capabilities. It includes tools such as whistleblowing, heat‑network compliance, battery passport, packaging EPR, OSHA record‑keeping, and more, all accessible via a free‑trial interface. The service is intended for compliance professionals and does not constitute legal advice.
+SystemLineage provides a static, public compliance deadline dataset covering regulatory requirements across multiple industries. The dataset is offered in JSON, CSV, and iCal formats under a CC BY 4.0 license, and is read‑only with no transactional capabilities. It includes tools such as whistleblowing, heat‑network compliance, battery passport, packaging EPR, OSHA record‑keeping, and more. The service is intended for compliance professionals and does not constitute legal advice.
 
-**Areas:** Company · Compliance · Dataset · Regulatory · OpenData
+**Areas:** Company · Compliance · Datasets · Regulatory · Open Data
 
 ## SystemLineage on APIs.io
 
@@ -116,24 +116,25 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [API reference](https://systemlineage.com/openapi.json)
 - [Changelog](https://systemlineage.com/changelog/)
 - [Security](https://systemlineage.com/security/)
+- [Compliance](https://systemlineage.com/trust/)
 - [Terms of service](https://systemlineage.com/terms/)
 - [Privacy policy](https://systemlineage.com/privacy-policy/)
 - [Status](https://systemlineage.com/status/)
 
 ## API Evangelist rating
 
-**Kin Score 48.9** — developing · rubric 0.27.0 · scored 2026-12-23
+**Kin Score 50.0** — developing · rubric 0.30.0 · scored 2026-12-27
 
 | Facet | Score |
 |---|---|
-| Discoverability | 65.0 |
-| Contract quality | 39.8 |
-| Contract governance | 65.5 |
-| Operational transparency | 42.1 |
+| Discoverability | 85.0 |
+| Contract quality | 43.3 |
+| Contract governance | 79.1 |
+| Operational transparency | 38.1 |
 | Developer ergonomics | 23.1 |
-| Access clarity | 57.4 |
+| Access clarity | 45.1 |
 
-**Agent readiness 45.2** — agent-ready (gated down from agent-native)
+**Agent readiness 44.2** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -159,8 +160,12 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
 | MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 35.3** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 35.3** — Government & Public Sector
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/systemlineage-com/](https://apis.io/providers/systemlineage-com/).
 
